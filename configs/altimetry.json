@@ -1,0 +1,33 @@
+{
+  "motion_sd_m": 0.012,
+  "range_sd_m": 0.035,
+  "initial_height_sd_m": 0.05,
+  "footprint_half_width_m": 0.10,
+  "edge_sd_m": 0.065,
+  "probability_floor": 0.015,
+  "missing_edge_prior": [0.45, 0.45, 0.10],
+  "transition": [[0.86, 0.04, 0.10], [0.04, 0.86, 0.10], [0.20, 0.20, 0.60]],
+  "offset_grid_m": [-0.30, -0.20, -0.10, 0.0, 0.10, 0.20, 0.30],
+  "offset_prior_sd_m": 0.12,
+  "zero_offset_mass": 0.90,
+  "initial_motion_range_mass": 0.06,
+  "prior_reversion": 0.002,
+  "likelihood_exponent": 0.65,
+  "range_support_m": [0.0, 2.5],
+  "bounded_nodes": 9,
+  "background_mass": 0.50,
+  "label_probability": 0.80,
+  "weak_geometry_exponent": 0.35,
+  "reject_innovation_sd": 3.0,
+  "lag_s": 0.40,
+  "motion_errors": {
+    "low": {"sample_sd_m": 0.004, "increment_bias_sd_m": 0.001},
+    "high": {"sample_sd_m": 0.018, "increment_bias_sd_m": 0.005}
+  },
+  "calibration": {
+    "offset_grid_m": [-0.31, 0.31, 0.01],
+    "clock_grid_s": [0.00, 0.30, 0.05],
+    "edge_logistic_scale_m": 0.033,
+    "mixed_half_width_m": 0.07
+  }
+}
